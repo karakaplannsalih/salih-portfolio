@@ -1167,7 +1167,7 @@ window.addEventListener("load", function() {
       return;
     }
 
-    grid.innerHTML = films.slice(0, 1).map(film => {
+    grid.innerHTML = films.slice(0, 4).map(film => {
       const title = film.title || "Untitled";
       const year = title.match(/\b(19|20)\d{2}\b/)?.[0] || "";
       const cleanTitle = title.replace(/,\s*(19|20)\d{2}.*$/, "");
